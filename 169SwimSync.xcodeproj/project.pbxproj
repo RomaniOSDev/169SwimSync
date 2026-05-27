@@ -3,33 +3,183 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3035363A2FC73B790062964D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303536302FC73B790062964D /* Assets.xcassets */; };
+		3035363C2FC73B790062964D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303536342FC73B790062964D /* LaunchScreen.storyboard */; };
+		3035363D2FC73B790062964D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303536362FC73B790062964D /* Main.storyboard */; };
+		3035363E2FC73B790062964D /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D02FC73B790062964D /* DateFormatting.swift */; };
+		3035363F2FC73B790062964D /* TagParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D12FC73B790062964D /* TagParser.swift */; };
+		303536402FC73B790062964D /* AppExternalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D32FC73B790062964D /* AppExternalLinks.swift */; };
+		303536412FC73B790062964D /* AppSettingsKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D52FC73B790062964D /* AppSettingsKeys.swift */; };
+		303536422FC73B790062964D /* Color+Swim.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D72FC73B790062964D /* Color+Swim.swift */; };
+		303536432FC73B790062964D /* HomeAssets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D82FC73B790062964D /* HomeAssets.swift */; };
+		303536442FC73B790062964D /* SwimDepth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535D92FC73B790062964D /* SwimDepth.swift */; };
+		303536452FC73B790062964D /* SwimDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535DA2FC73B790062964D /* SwimDesignSystem.swift */; };
+		303536462FC73B790062964D /* CalendarGateEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535DD2FC73B790062964D /* CalendarGateEvaluator.swift */; };
+		303536472FC73B790062964D /* DeferredLaunchCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535DE2FC73B790062964D /* DeferredLaunchCanvas.swift */; };
+		303536482FC73B790062964D /* LaunchDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535DF2FC73B790062964D /* LaunchDestination.swift */; };
+		303536492FC73B790062964D /* LaunchFlowDebugOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E02FC73B790062964D /* LaunchFlowDebugOptions.swift */; };
+		3035364A2FC73B790062964D /* LaunchFlowLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E12FC73B790062964D /* LaunchFlowLogger.swift */; };
+		3035364B2FC73B790062964D /* LaunchFlowResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E22FC73B790062964D /* LaunchFlowResolver.swift */; };
+		3035364C2FC73B790062964D /* LaunchFlowSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E32FC73B790062964D /* LaunchFlowSecrets.swift */; };
+		3035364D2FC73B790062964D /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E42FC73B790062964D /* LaunchSessionStore.swift */; };
+		3035364E2FC73B790062964D /* LaunchStagingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E52FC73B790062964D /* LaunchStagingState.swift */; };
+		3035364F2FC73B790062964D /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E62FC73B790062964D /* RemoteEntryProbe.swift */; };
+		303536502FC73B790062964D /* RemoteEntryURLComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E72FC73B790062964D /* RemoteEntryURLComposer.swift */; };
+		303536512FC73B790062964D /* RootWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E82FC73B790062964D /* RootWindowPresenter.swift */; };
+		303536522FC73B790062964D /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535E92FC73B790062964D /* WebDocumentSurfaceView.swift */; };
+		303536532FC73B790062964D /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535EB2FC73B790062964D /* Achievement.swift */; };
+		303536542FC73B790062964D /* OnboardingPageData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535EC2FC73B790062964D /* OnboardingPageData.swift */; };
+		303536552FC73B790062964D /* PersonalRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535ED2FC73B790062964D /* PersonalRecord.swift */; };
+		303536562FC73B790062964D /* PoolLength.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535EE2FC73B790062964D /* PoolLength.swift */; };
+		303536572FC73B790062964D /* PRHistoryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535EF2FC73B790062964D /* PRHistoryEntry.swift */; };
+		303536582FC73B790062964D /* SessionSortOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F02FC73B790062964D /* SessionSortOption.swift */; };
+		303536592FC73B790062964D /* SwimFeeling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F12FC73B790062964D /* SwimFeeling.swift */; };
+		3035365A2FC73B790062964D /* SwimGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F22FC73B790062964D /* SwimGoal.swift */; };
+		3035365B2FC73B790062964D /* SwimGoalType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F32FC73B790062964D /* SwimGoalType.swift */; };
+		3035365C2FC73B790062964D /* SwimSegment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F42FC73B790062964D /* SwimSegment.swift */; };
+		3035365D2FC73B790062964D /* SwimSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F52FC73B790062964D /* SwimSession.swift */; };
+		3035365E2FC73B790062964D /* SwimStat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F62FC73B790062964D /* SwimStat.swift */; };
+		3035365F2FC73B790062964D /* SwimStroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F72FC73B790062964D /* SwimStroke.swift */; };
+		303536602FC73B790062964D /* TrainingZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F82FC73B790062964D /* TrainingZone.swift */; };
+		303536612FC73B790062964D /* WorkoutTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535F92FC73B790062964D /* WorkoutTemplate.swift */; };
+		303536622FC73B790062964D /* AppMarketingCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535FB2FC73B790062964D /* AppMarketingCopy.swift */; };
+		303536632FC73B790062964D /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535FD2FC73B790062964D /* NotificationManager.swift */; };
+		303536642FC73B790062964D /* PoolTimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303535FF2FC73B790062964D /* PoolTimerViewModel.swift */; };
+		303536652FC73B790062964D /* SwimSyncViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536002FC73B790062964D /* SwimSyncViewModel.swift */; };
+		303536662FC73B790062964D /* AchievementsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536022FC73B790062964D /* AchievementsSection.swift */; };
+		303536672FC73B790062964D /* ActivityHeatmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536032FC73B790062964D /* ActivityHeatmapView.swift */; };
+		303536682FC73B790062964D /* DashboardHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536042FC73B790062964D /* DashboardHeader.swift */; };
+		303536692FC73B790062964D /* FilterSortBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536052FC73B790062964D /* FilterSortBar.swift */; };
+		3035366A2FC73B790062964D /* GoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536062FC73B790062964D /* GoalCard.swift */; };
+		3035366B2FC73B790062964D /* RecordRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536072FC73B790062964D /* RecordRow.swift */; };
+		3035366C2FC73B790062964D /* SessionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536082FC73B790062964D /* SessionCard.swift */; };
+		3035366D2FC73B790062964D /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536092FC73B790062964D /* StatCard.swift */; };
+		3035366E2FC73B790062964D /* StreakCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035360A2FC73B790062964D /* StreakCard.swift */; };
+		3035366F2FC73B790062964D /* StrokeStatRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035360B2FC73B790062964D /* StrokeStatRow.swift */; };
+		303536702FC73B790062964D /* SwimScreenHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035360C2FC73B790062964D /* SwimScreenHeader.swift */; };
+		303536712FC73B790062964D /* TrendCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035360D2FC73B790062964D /* TrendCell.swift */; };
+		303536722FC73B790062964D /* WeeklyGoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035360E2FC73B790062964D /* WeeklyGoalCard.swift */; };
+		303536732FC73B790062964D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536102FC73B790062964D /* DashboardView.swift */; };
+		303536742FC73B790062964D /* PoolTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536112FC73B790062964D /* PoolTimerView.swift */; };
+		303536752FC73B790062964D /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536122FC73B790062964D /* SessionDetailView.swift */; };
+		303536762FC73B790062964D /* SessionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536132FC73B790062964D /* SessionFormView.swift */; };
+		303536772FC73B790062964D /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536152FC73B790062964D /* AddGoalView.swift */; };
+		303536782FC73B790062964D /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536162FC73B790062964D /* GoalsView.swift */; };
+		303536792FC73B790062964D /* HomeAchievementsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536182FC73B790062964D /* HomeAchievementsWidget.swift */; };
+		3035367A2FC73B790062964D /* HomeActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536192FC73B790062964D /* HomeActivityWidget.swift */; };
+		3035367B2FC73B790062964D /* HomeHeroWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361A2FC73B790062964D /* HomeHeroWidget.swift */; };
+		3035367C2FC73B790062964D /* HomeQuickActionsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361B2FC73B790062964D /* HomeQuickActionsWidget.swift */; };
+		3035367D2FC73B790062964D /* HomeStatGridWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361C2FC73B790062964D /* HomeStatGridWidget.swift */; };
+		3035367E2FC73B790062964D /* HomeStreakWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361D2FC73B790062964D /* HomeStreakWidget.swift */; };
+		3035367F2FC73B790062964D /* HomeWeeklyWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361E2FC73B790062964D /* HomeWeeklyWidget.swift */; };
+		303536802FC73B790062964D /* HomeWorkoutsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035361F2FC73B790062964D /* HomeWorkoutsWidget.swift */; };
+		303536812FC73B790062964D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536212FC73B790062964D /* HomeView.swift */; };
+		303536822FC73B790062964D /* OnboardingPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536232FC73B790062964D /* OnboardingPageView.swift */; };
+		303536832FC73B790062964D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536242FC73B790062964D /* OnboardingView.swift */; };
+		303536842FC73B790062964D /* AddRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536262FC73B790062964D /* AddRecordView.swift */; };
+		303536852FC73B790062964D /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536272FC73B790062964D /* RecordsView.swift */; };
+		303536862FC73B790062964D /* SettingsLinkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536292FC73B790062964D /* SettingsLinkRow.swift */; };
+		303536872FC73B790062964D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035362A2FC73B790062964D /* SettingsView.swift */; };
+		303536882FC73B790062964D /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035362C2FC73B790062964D /* StatsView.swift */; };
+		303536892FC73B790062964D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3035362F2FC73B790062964D /* AppDelegate.swift */; };
+		3035368A2FC73B790062964D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536312FC73B790062964D /* ContentView.swift */; };
+		3035368B2FC73B790062964D /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536372FC73B790062964D /* SceneDelegate.swift */; };
+		3035368C2FC73B790062964D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303536382FC73B790062964D /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		27368AB26E66E8E445D08EB7 /* Pods-169SwimSync.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-169SwimSync.release.xcconfig"; path = "Target Support Files/Pods-169SwimSync/Pods-169SwimSync.release.xcconfig"; sourceTree = "<group>"; };
 		300304532FC052370058EE20 /* 169SwimSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 169SwimSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		303535D02FC73B790062964D /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		303535D12FC73B790062964D /* TagParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagParser.swift; sourceTree = "<group>"; };
+		303535D32FC73B790062964D /* AppExternalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExternalLinks.swift; sourceTree = "<group>"; };
+		303535D52FC73B790062964D /* AppSettingsKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsKeys.swift; sourceTree = "<group>"; };
+		303535D72FC73B790062964D /* Color+Swim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Swim.swift"; sourceTree = "<group>"; };
+		303535D82FC73B790062964D /* HomeAssets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeAssets.swift; sourceTree = "<group>"; };
+		303535D92FC73B790062964D /* SwimDepth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimDepth.swift; sourceTree = "<group>"; };
+		303535DA2FC73B790062964D /* SwimDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimDesignSystem.swift; sourceTree = "<group>"; };
+		303535DD2FC73B790062964D /* CalendarGateEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarGateEvaluator.swift; sourceTree = "<group>"; };
+		303535DE2FC73B790062964D /* DeferredLaunchCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeferredLaunchCanvas.swift; sourceTree = "<group>"; };
+		303535DF2FC73B790062964D /* LaunchDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDestination.swift; sourceTree = "<group>"; };
+		303535E02FC73B790062964D /* LaunchFlowDebugOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowDebugOptions.swift; sourceTree = "<group>"; };
+		303535E12FC73B790062964D /* LaunchFlowLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowLogger.swift; sourceTree = "<group>"; };
+		303535E22FC73B790062964D /* LaunchFlowResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowResolver.swift; sourceTree = "<group>"; };
+		303535E32FC73B790062964D /* LaunchFlowSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowSecrets.swift; sourceTree = "<group>"; };
+		303535E42FC73B790062964D /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		303535E52FC73B790062964D /* LaunchStagingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchStagingState.swift; sourceTree = "<group>"; };
+		303535E62FC73B790062964D /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		303535E72FC73B790062964D /* RemoteEntryURLComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryURLComposer.swift; sourceTree = "<group>"; };
+		303535E82FC73B790062964D /* RootWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootWindowPresenter.swift; sourceTree = "<group>"; };
+		303535E92FC73B790062964D /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
+		303535EB2FC73B790062964D /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		303535EC2FC73B790062964D /* OnboardingPageData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageData.swift; sourceTree = "<group>"; };
+		303535ED2FC73B790062964D /* PersonalRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalRecord.swift; sourceTree = "<group>"; };
+		303535EE2FC73B790062964D /* PoolLength.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoolLength.swift; sourceTree = "<group>"; };
+		303535EF2FC73B790062964D /* PRHistoryEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PRHistoryEntry.swift; sourceTree = "<group>"; };
+		303535F02FC73B790062964D /* SessionSortOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSortOption.swift; sourceTree = "<group>"; };
+		303535F12FC73B790062964D /* SwimFeeling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimFeeling.swift; sourceTree = "<group>"; };
+		303535F22FC73B790062964D /* SwimGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimGoal.swift; sourceTree = "<group>"; };
+		303535F32FC73B790062964D /* SwimGoalType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimGoalType.swift; sourceTree = "<group>"; };
+		303535F42FC73B790062964D /* SwimSegment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimSegment.swift; sourceTree = "<group>"; };
+		303535F52FC73B790062964D /* SwimSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimSession.swift; sourceTree = "<group>"; };
+		303535F62FC73B790062964D /* SwimStat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimStat.swift; sourceTree = "<group>"; };
+		303535F72FC73B790062964D /* SwimStroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimStroke.swift; sourceTree = "<group>"; };
+		303535F82FC73B790062964D /* TrainingZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingZone.swift; sourceTree = "<group>"; };
+		303535F92FC73B790062964D /* WorkoutTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTemplate.swift; sourceTree = "<group>"; };
+		303535FB2FC73B790062964D /* AppMarketingCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMarketingCopy.swift; sourceTree = "<group>"; };
+		303535FD2FC73B790062964D /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		303535FF2FC73B790062964D /* PoolTimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoolTimerViewModel.swift; sourceTree = "<group>"; };
+		303536002FC73B790062964D /* SwimSyncViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimSyncViewModel.swift; sourceTree = "<group>"; };
+		303536022FC73B790062964D /* AchievementsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsSection.swift; sourceTree = "<group>"; };
+		303536032FC73B790062964D /* ActivityHeatmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityHeatmapView.swift; sourceTree = "<group>"; };
+		303536042FC73B790062964D /* DashboardHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardHeader.swift; sourceTree = "<group>"; };
+		303536052FC73B790062964D /* FilterSortBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSortBar.swift; sourceTree = "<group>"; };
+		303536062FC73B790062964D /* GoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCard.swift; sourceTree = "<group>"; };
+		303536072FC73B790062964D /* RecordRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordRow.swift; sourceTree = "<group>"; };
+		303536082FC73B790062964D /* SessionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCard.swift; sourceTree = "<group>"; };
+		303536092FC73B790062964D /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		3035360A2FC73B790062964D /* StreakCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCard.swift; sourceTree = "<group>"; };
+		3035360B2FC73B790062964D /* StrokeStatRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeStatRow.swift; sourceTree = "<group>"; };
+		3035360C2FC73B790062964D /* SwimScreenHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimScreenHeader.swift; sourceTree = "<group>"; };
+		3035360D2FC73B790062964D /* TrendCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendCell.swift; sourceTree = "<group>"; };
+		3035360E2FC73B790062964D /* WeeklyGoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyGoalCard.swift; sourceTree = "<group>"; };
+		303536102FC73B790062964D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		303536112FC73B790062964D /* PoolTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoolTimerView.swift; sourceTree = "<group>"; };
+		303536122FC73B790062964D /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDetailView.swift; sourceTree = "<group>"; };
+		303536132FC73B790062964D /* SessionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionFormView.swift; sourceTree = "<group>"; };
+		303536152FC73B790062964D /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGoalView.swift; sourceTree = "<group>"; };
+		303536162FC73B790062964D /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		303536182FC73B790062964D /* HomeAchievementsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeAchievementsWidget.swift; sourceTree = "<group>"; };
+		303536192FC73B790062964D /* HomeActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeActivityWidget.swift; sourceTree = "<group>"; };
+		3035361A2FC73B790062964D /* HomeHeroWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeHeroWidget.swift; sourceTree = "<group>"; };
+		3035361B2FC73B790062964D /* HomeQuickActionsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeQuickActionsWidget.swift; sourceTree = "<group>"; };
+		3035361C2FC73B790062964D /* HomeStatGridWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStatGridWidget.swift; sourceTree = "<group>"; };
+		3035361D2FC73B790062964D /* HomeStreakWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStreakWidget.swift; sourceTree = "<group>"; };
+		3035361E2FC73B790062964D /* HomeWeeklyWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWeeklyWidget.swift; sourceTree = "<group>"; };
+		3035361F2FC73B790062964D /* HomeWorkoutsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWorkoutsWidget.swift; sourceTree = "<group>"; };
+		303536212FC73B790062964D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		303536232FC73B790062964D /* OnboardingPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageView.swift; sourceTree = "<group>"; };
+		303536242FC73B790062964D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		303536262FC73B790062964D /* AddRecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecordView.swift; sourceTree = "<group>"; };
+		303536272FC73B790062964D /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+		303536292FC73B790062964D /* SettingsLinkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsLinkRow.swift; sourceTree = "<group>"; };
+		3035362A2FC73B790062964D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3035362C2FC73B790062964D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		3035362F2FC73B790062964D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		303536302FC73B790062964D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		303536312FC73B790062964D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		303536322FC73B790062964D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		303536332FC73B790062964D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		303536352FC73B790062964D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		303536372FC73B790062964D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		303536382FC73B790062964D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B106B9EC5C374505611ECB64 /* Pods-169SwimSync.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-169SwimSync.debug.xcconfig"; path = "Target Support Files/Pods-169SwimSync/Pods-169SwimSync.debug.xcconfig"; sourceTree = "<group>"; };
+		C5421AA1606D056B9328C670 /* Pods_169SwimSync.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_169SwimSync.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		300304652FC052380058EE20 /* Exceptions for "169SwimSync" folder in "169SwimSync" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 300304522FC052370058EE20 /* 169SwimSync */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		300304552FC052370058EE20 /* 169SwimSync */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				300304652FC052380058EE20 /* Exceptions for "169SwimSync" folder in "169SwimSync" target */,
-			);
-			path = 169SwimSync;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		300304502FC052370058EE20 /* Frameworks */ = {
@@ -42,11 +192,30 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1EF3BD3A448595212F8591A7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C5421AA1606D056B9328C670 /* Pods_169SwimSync.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2375555577FF003F59DFE9D3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B106B9EC5C374505611ECB64 /* Pods-169SwimSync.debug.xcconfig */,
+				27368AB26E66E8E445D08EB7 /* Pods-169SwimSync.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		3003044A2FC052370058EE20 = {
 			isa = PBXGroup;
 			children = (
-				300304552FC052370058EE20 /* 169SwimSync */,
+				303536392FC73B790062964D /* 169SwimSync */,
 				300304542FC052370058EE20 /* Products */,
+				2375555577FF003F59DFE9D3 /* Pods */,
+				1EF3BD3A448595212F8591A7 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +227,264 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		303535CF2FC73B790062964D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		303535D22FC73B790062964D /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				303535D02FC73B790062964D /* DateFormatting.swift */,
+				303535D12FC73B790062964D /* TagParser.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		303535D42FC73B790062964D /* Links */ = {
+			isa = PBXGroup;
+			children = (
+				303535D32FC73B790062964D /* AppExternalLinks.swift */,
+			);
+			path = Links;
+			sourceTree = "<group>";
+		};
+		303535D62FC73B790062964D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				303535D52FC73B790062964D /* AppSettingsKeys.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		303535DB2FC73B790062964D /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				303535D72FC73B790062964D /* Color+Swim.swift */,
+				303535D82FC73B790062964D /* HomeAssets.swift */,
+				303535D92FC73B790062964D /* SwimDepth.swift */,
+				303535DA2FC73B790062964D /* SwimDesignSystem.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		303535DC2FC73B790062964D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				303535CF2FC73B790062964D /* Extensions */,
+				303535D22FC73B790062964D /* Helpers */,
+				303535D42FC73B790062964D /* Links */,
+				303535D62FC73B790062964D /* Settings */,
+				303535DB2FC73B790062964D /* Theme */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		303535EA2FC73B790062964D /* LaunchFlow */ = {
+			isa = PBXGroup;
+			children = (
+				303535DD2FC73B790062964D /* CalendarGateEvaluator.swift */,
+				303535DE2FC73B790062964D /* DeferredLaunchCanvas.swift */,
+				303535DF2FC73B790062964D /* LaunchDestination.swift */,
+				303535E02FC73B790062964D /* LaunchFlowDebugOptions.swift */,
+				303535E12FC73B790062964D /* LaunchFlowLogger.swift */,
+				303535E22FC73B790062964D /* LaunchFlowResolver.swift */,
+				303535E32FC73B790062964D /* LaunchFlowSecrets.swift */,
+				303535E42FC73B790062964D /* LaunchSessionStore.swift */,
+				303535E52FC73B790062964D /* LaunchStagingState.swift */,
+				303535E62FC73B790062964D /* RemoteEntryProbe.swift */,
+				303535E72FC73B790062964D /* RemoteEntryURLComposer.swift */,
+				303535E82FC73B790062964D /* RootWindowPresenter.swift */,
+				303535E92FC73B790062964D /* WebDocumentSurfaceView.swift */,
+			);
+			path = LaunchFlow;
+			sourceTree = "<group>";
+		};
+		303535FA2FC73B790062964D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				303535EB2FC73B790062964D /* Achievement.swift */,
+				303535EC2FC73B790062964D /* OnboardingPageData.swift */,
+				303535ED2FC73B790062964D /* PersonalRecord.swift */,
+				303535EE2FC73B790062964D /* PoolLength.swift */,
+				303535EF2FC73B790062964D /* PRHistoryEntry.swift */,
+				303535F02FC73B790062964D /* SessionSortOption.swift */,
+				303535F12FC73B790062964D /* SwimFeeling.swift */,
+				303535F22FC73B790062964D /* SwimGoal.swift */,
+				303535F32FC73B790062964D /* SwimGoalType.swift */,
+				303535F42FC73B790062964D /* SwimSegment.swift */,
+				303535F52FC73B790062964D /* SwimSession.swift */,
+				303535F62FC73B790062964D /* SwimStat.swift */,
+				303535F72FC73B790062964D /* SwimStroke.swift */,
+				303535F82FC73B790062964D /* TrainingZone.swift */,
+				303535F92FC73B790062964D /* WorkoutTemplate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		303535FC2FC73B790062964D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				303535FB2FC73B790062964D /* AppMarketingCopy.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		303535FE2FC73B790062964D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				303535FD2FC73B790062964D /* NotificationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		303536012FC73B790062964D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				303535FF2FC73B790062964D /* PoolTimerViewModel.swift */,
+				303536002FC73B790062964D /* SwimSyncViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3035360F2FC73B790062964D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				303536022FC73B790062964D /* AchievementsSection.swift */,
+				303536032FC73B790062964D /* ActivityHeatmapView.swift */,
+				303536042FC73B790062964D /* DashboardHeader.swift */,
+				303536052FC73B790062964D /* FilterSortBar.swift */,
+				303536062FC73B790062964D /* GoalCard.swift */,
+				303536072FC73B790062964D /* RecordRow.swift */,
+				303536082FC73B790062964D /* SessionCard.swift */,
+				303536092FC73B790062964D /* StatCard.swift */,
+				3035360A2FC73B790062964D /* StreakCard.swift */,
+				3035360B2FC73B790062964D /* StrokeStatRow.swift */,
+				3035360C2FC73B790062964D /* SwimScreenHeader.swift */,
+				3035360D2FC73B790062964D /* TrendCell.swift */,
+				3035360E2FC73B790062964D /* WeeklyGoalCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		303536142FC73B790062964D /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				303536102FC73B790062964D /* DashboardView.swift */,
+				303536112FC73B790062964D /* PoolTimerView.swift */,
+				303536122FC73B790062964D /* SessionDetailView.swift */,
+				303536132FC73B790062964D /* SessionFormView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		303536172FC73B790062964D /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+				303536152FC73B790062964D /* AddGoalView.swift */,
+				303536162FC73B790062964D /* GoalsView.swift */,
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		303536202FC73B790062964D /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				303536182FC73B790062964D /* HomeAchievementsWidget.swift */,
+				303536192FC73B790062964D /* HomeActivityWidget.swift */,
+				3035361A2FC73B790062964D /* HomeHeroWidget.swift */,
+				3035361B2FC73B790062964D /* HomeQuickActionsWidget.swift */,
+				3035361C2FC73B790062964D /* HomeStatGridWidget.swift */,
+				3035361D2FC73B790062964D /* HomeStreakWidget.swift */,
+				3035361E2FC73B790062964D /* HomeWeeklyWidget.swift */,
+				3035361F2FC73B790062964D /* HomeWorkoutsWidget.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		303536222FC73B790062964D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				303536202FC73B790062964D /* Widgets */,
+				303536212FC73B790062964D /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		303536252FC73B790062964D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				303536232FC73B790062964D /* OnboardingPageView.swift */,
+				303536242FC73B790062964D /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		303536282FC73B790062964D /* Records */ = {
+			isa = PBXGroup;
+			children = (
+				303536262FC73B790062964D /* AddRecordView.swift */,
+				303536272FC73B790062964D /* RecordsView.swift */,
+			);
+			path = Records;
+			sourceTree = "<group>";
+		};
+		3035362B2FC73B790062964D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				303536292FC73B790062964D /* SettingsLinkRow.swift */,
+				3035362A2FC73B790062964D /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3035362D2FC73B790062964D /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				3035362C2FC73B790062964D /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		3035362E2FC73B790062964D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3035360F2FC73B790062964D /* Components */,
+				303536142FC73B790062964D /* Dashboard */,
+				303536172FC73B790062964D /* Goals */,
+				303536222FC73B790062964D /* Home */,
+				303536252FC73B790062964D /* Onboarding */,
+				303536282FC73B790062964D /* Records */,
+				3035362B2FC73B790062964D /* Settings */,
+				3035362D2FC73B790062964D /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		303536392FC73B790062964D /* 169SwimSync */ = {
+			isa = PBXGroup;
+			children = (
+				303535DC2FC73B790062964D /* Core */,
+				303535EA2FC73B790062964D /* LaunchFlow */,
+				303535FA2FC73B790062964D /* Models */,
+				303535FC2FC73B790062964D /* Resources */,
+				303535FE2FC73B790062964D /* Services */,
+				303536012FC73B790062964D /* ViewModels */,
+				3035362E2FC73B790062964D /* Views */,
+				3035362F2FC73B790062964D /* AppDelegate.swift */,
+				303536302FC73B790062964D /* Assets.xcassets */,
+				303536312FC73B790062964D /* ContentView.swift */,
+				303536322FC73B790062964D /* Info.plist */,
+				303536342FC73B790062964D /* LaunchScreen.storyboard */,
+				303536362FC73B790062964D /* Main.storyboard */,
+				303536372FC73B790062964D /* SceneDelegate.swift */,
+				303536382FC73B790062964D /* ViewController.swift */,
+			);
+			path = 169SwimSync;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +492,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 300304662FC052380058EE20 /* Build configuration list for PBXNativeTarget "169SwimSync" */;
 			buildPhases = (
+				48DC7CF107469C59341FA1F8 /* [CP] Check Pods Manifest.lock */,
 				3003044F2FC052370058EE20 /* Sources */,
 				300304502FC052370058EE20 /* Frameworks */,
 				300304512FC052370058EE20 /* Resources */,
@@ -73,12 +501,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				300304552FC052370058EE20 /* 169SwimSync */,
-			);
 			name = 169SwimSync;
-			packageProductDependencies = (
-			);
 			productName = 169SwimSync;
 			productReference = 300304532FC052370058EE20 /* 169SwimSync.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +522,7 @@
 				};
 			};
 			buildConfigurationList = 3003044E2FC052370058EE20 /* Build configuration list for PBXProject "169SwimSync" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +530,6 @@
 				Base,
 			);
 			mainGroup = 3003044A2FC052370058EE20;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 300304542FC052370058EE20 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +544,151 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3035363A2FC73B790062964D /* Assets.xcassets in Resources */,
+				3035363C2FC73B790062964D /* LaunchScreen.storyboard in Resources */,
+				3035363D2FC73B790062964D /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		48DC7CF107469C59341FA1F8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-169SwimSync-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3003044F2FC052370058EE20 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3035363E2FC73B790062964D /* DateFormatting.swift in Sources */,
+				3035363F2FC73B790062964D /* TagParser.swift in Sources */,
+				303536402FC73B790062964D /* AppExternalLinks.swift in Sources */,
+				303536412FC73B790062964D /* AppSettingsKeys.swift in Sources */,
+				303536422FC73B790062964D /* Color+Swim.swift in Sources */,
+				303536432FC73B790062964D /* HomeAssets.swift in Sources */,
+				303536442FC73B790062964D /* SwimDepth.swift in Sources */,
+				303536452FC73B790062964D /* SwimDesignSystem.swift in Sources */,
+				303536462FC73B790062964D /* CalendarGateEvaluator.swift in Sources */,
+				303536472FC73B790062964D /* DeferredLaunchCanvas.swift in Sources */,
+				303536482FC73B790062964D /* LaunchDestination.swift in Sources */,
+				303536492FC73B790062964D /* LaunchFlowDebugOptions.swift in Sources */,
+				3035364A2FC73B790062964D /* LaunchFlowLogger.swift in Sources */,
+				3035364B2FC73B790062964D /* LaunchFlowResolver.swift in Sources */,
+				3035364C2FC73B790062964D /* LaunchFlowSecrets.swift in Sources */,
+				3035364D2FC73B790062964D /* LaunchSessionStore.swift in Sources */,
+				3035364E2FC73B790062964D /* LaunchStagingState.swift in Sources */,
+				3035364F2FC73B790062964D /* RemoteEntryProbe.swift in Sources */,
+				303536502FC73B790062964D /* RemoteEntryURLComposer.swift in Sources */,
+				303536512FC73B790062964D /* RootWindowPresenter.swift in Sources */,
+				303536522FC73B790062964D /* WebDocumentSurfaceView.swift in Sources */,
+				303536532FC73B790062964D /* Achievement.swift in Sources */,
+				303536542FC73B790062964D /* OnboardingPageData.swift in Sources */,
+				303536552FC73B790062964D /* PersonalRecord.swift in Sources */,
+				303536562FC73B790062964D /* PoolLength.swift in Sources */,
+				303536572FC73B790062964D /* PRHistoryEntry.swift in Sources */,
+				303536582FC73B790062964D /* SessionSortOption.swift in Sources */,
+				303536592FC73B790062964D /* SwimFeeling.swift in Sources */,
+				3035365A2FC73B790062964D /* SwimGoal.swift in Sources */,
+				3035365B2FC73B790062964D /* SwimGoalType.swift in Sources */,
+				3035365C2FC73B790062964D /* SwimSegment.swift in Sources */,
+				3035365D2FC73B790062964D /* SwimSession.swift in Sources */,
+				3035365E2FC73B790062964D /* SwimStat.swift in Sources */,
+				3035365F2FC73B790062964D /* SwimStroke.swift in Sources */,
+				303536602FC73B790062964D /* TrainingZone.swift in Sources */,
+				303536612FC73B790062964D /* WorkoutTemplate.swift in Sources */,
+				303536622FC73B790062964D /* AppMarketingCopy.swift in Sources */,
+				303536632FC73B790062964D /* NotificationManager.swift in Sources */,
+				303536642FC73B790062964D /* PoolTimerViewModel.swift in Sources */,
+				303536652FC73B790062964D /* SwimSyncViewModel.swift in Sources */,
+				303536662FC73B790062964D /* AchievementsSection.swift in Sources */,
+				303536672FC73B790062964D /* ActivityHeatmapView.swift in Sources */,
+				303536682FC73B790062964D /* DashboardHeader.swift in Sources */,
+				303536692FC73B790062964D /* FilterSortBar.swift in Sources */,
+				3035366A2FC73B790062964D /* GoalCard.swift in Sources */,
+				3035366B2FC73B790062964D /* RecordRow.swift in Sources */,
+				3035366C2FC73B790062964D /* SessionCard.swift in Sources */,
+				3035366D2FC73B790062964D /* StatCard.swift in Sources */,
+				3035366E2FC73B790062964D /* StreakCard.swift in Sources */,
+				3035366F2FC73B790062964D /* StrokeStatRow.swift in Sources */,
+				303536702FC73B790062964D /* SwimScreenHeader.swift in Sources */,
+				303536712FC73B790062964D /* TrendCell.swift in Sources */,
+				303536722FC73B790062964D /* WeeklyGoalCard.swift in Sources */,
+				303536732FC73B790062964D /* DashboardView.swift in Sources */,
+				303536742FC73B790062964D /* PoolTimerView.swift in Sources */,
+				303536752FC73B790062964D /* SessionDetailView.swift in Sources */,
+				303536762FC73B790062964D /* SessionFormView.swift in Sources */,
+				303536772FC73B790062964D /* AddGoalView.swift in Sources */,
+				303536782FC73B790062964D /* GoalsView.swift in Sources */,
+				303536792FC73B790062964D /* HomeAchievementsWidget.swift in Sources */,
+				3035367A2FC73B790062964D /* HomeActivityWidget.swift in Sources */,
+				3035367B2FC73B790062964D /* HomeHeroWidget.swift in Sources */,
+				3035367C2FC73B790062964D /* HomeQuickActionsWidget.swift in Sources */,
+				3035367D2FC73B790062964D /* HomeStatGridWidget.swift in Sources */,
+				3035367E2FC73B790062964D /* HomeStreakWidget.swift in Sources */,
+				3035367F2FC73B790062964D /* HomeWeeklyWidget.swift in Sources */,
+				303536802FC73B790062964D /* HomeWorkoutsWidget.swift in Sources */,
+				303536812FC73B790062964D /* HomeView.swift in Sources */,
+				303536822FC73B790062964D /* OnboardingPageView.swift in Sources */,
+				303536832FC73B790062964D /* OnboardingView.swift in Sources */,
+				303536842FC73B790062964D /* AddRecordView.swift in Sources */,
+				303536852FC73B790062964D /* RecordsView.swift in Sources */,
+				303536862FC73B790062964D /* SettingsLinkRow.swift in Sources */,
+				303536872FC73B790062964D /* SettingsView.swift in Sources */,
+				303536882FC73B790062964D /* StatsView.swift in Sources */,
+				303536892FC73B790062964D /* AppDelegate.swift in Sources */,
+				3035368A2FC73B790062964D /* ContentView.swift in Sources */,
+				3035368B2FC73B790062964D /* SceneDelegate.swift in Sources */,
+				3035368C2FC73B790062964D /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		303536342FC73B790062964D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303536332FC73B790062964D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		303536362FC73B790062964D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303536352FC73B790062964D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		300304672FC052380058EE20 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B106B9EC5C374505611ECB64 /* Pods-169SwimSync.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +696,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 169SwimSync/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MySwimMetrics;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-69SwimSync";
+				PRODUCT_BUNDLE_IDENTIFIER = com.eri.m8sw1mm3tr1cs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		300304682FC052380058EE20 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 27368AB26E66E8E445D08EB7 /* Pods-169SwimSync.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +734,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 169SwimSync/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MySwimMetrics;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-69SwimSync";
+				PRODUCT_BUNDLE_IDENTIFIER = com.eri.m8sw1mm3tr1cs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
